@@ -1,1 +1,160 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090707">
+  <title>VINCENZO | The Birthday Affair</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="loader">
+    <h1>VINCENZO</h1>
+    <p>THE BIRTHDAY AFFAIR</p>
+  </div>
+
+  <div class="balloons" aria-hidden="true">
+    <span>🎈</span><span>🎈</span><span>🎈</span>
+    <span>🎈</span><span>🎈</span><span>🎈</span>
+  </div>
+
+  <header class="hero" id="home">
+    <p class="eyebrow">A SPECIAL CELEBRATION</p>
+    <h1>VINCENZO</h1>
+    <p class="subtitle">THE BIRTHDAY AFFAIR</p>
+
+    <div class="cake-area">
+      <div class="cake">🎂</div>
+      <p>A little wish. A lot of magic.</p>
+      <button id="wishButton">MAKE A WISH ✨</button>
+    </div>
+
+    <button id="enterButton" class="hidden">
+      ENTER THE CELEBRATION
+    </button>
+  </header>
+
+  <main id="celebration" class="hidden">
+
+    <section class="section" id="vincenzo">
+      <p class="eyebrow">A MESSAGE FROM ITALY</p>
+      <h2>Vincenzo's Birthday Wish</h2>
+      <img
+        class="feature-image"
+        src="images/vincenzo-birthday-wish.png"
+        alt="A special birthday greeting for Lenore"
+      >
+      <p>For someone who deserves a celebration as extraordinary as her.</p>
+    </section>
+
+    <section class="section" id="memories">
+      <p class="eyebrow">OUR LITTLE WORLD</p>
+      <h2>Beautiful Memories</h2>
+      <img
+        class="collage"
+        src="images/lenore-collage.jpg"
+        alt="The original STELON birthday collage"
+      >
+      <p>Every memory has its own little magic. ♡</p>
+    </section>
+
+    <section class="section" id="letter">
+      <p class="eyebrow">CLASSIFIED • PERSONAL</p>
+      <h2>A Secret Letter</h2>
+      <div class="envelope" id="envelope">
+        <div class="letter">
+          <h3>Happy Birthday, Lenore! ♡</h3>
+
+          <p>May your special day be filled with endless happiness, beautiful surprises, lots of laughter and countless reasons to smile. May Kanha ji always bless you, protect you and keep you surrounded by positivity and love. I hope this new chapter of your life brings you everything your heart wishes for! ❤️✨</p>
+
+          <p>I hope every little wish of yours comes true, every dream takes you closer to success and every new day gives you another reason to be grateful. Keep shining and spreading your beautiful energy wherever you go! 🦋💗</p>
+
+          <p>Lenore, you are one of those people who deserve the biggest smile on their birthday! May you always have people around you who understand you, appreciate you and make you feel special. Never let the little difficulties of life take away your sparkle. 🥹🌷</p>
+
+          <p>I wish you a life full of success, peace, good health and unending joy! May you achieve everything you have been working for. May Kanha ji guide you through every difficult path and bless you with strength. 🙏🏻❤️</p>
+
+          <p>Birthdays aren't just about cake, gifts and candles, they're about celebrating an amazing soul! So today, I hope you feel extra loved, appreciated and celebrated. 🎀🤍</p>
+
+          <p>Never stop being your amazing self, Lenore! Keep chasing your dreams, enjoying the little things, laughing and making memories that you will cherish forever. 🫶🏻✨</p>
+
+          <p>May this new age of yours be filled with new opportunities, happy surprises and unforgettable memories! May every tomorrow be even better than yesterday! 🌸🥰</p>
+
+          <p>I hope you always find a reason to smile, even on your most ordinary days. May your life always be surrounded by genuine people, pure intentions and endless blessings. 🤧💞</p>
+
+          <p>Never forget how special you are! I pray that Kanha ji always keeps his loving hand over you and fills your life with blessings beyond your expectations. Keep smiling and keep growing! 🥹❤️</p>
+
+          <p>Happy birthday once again, Lenore! May this birthday become one of your sweetest memories. Eat lots of cake, enjoy every moment and have the most magical day ever! 🥳🎂❤️✨</p>
+        </div>
+      </div>
+      <button id="letterButton">OPEN YOUR LETTER 💌</button>
+    </section>
+
+    <section class="section" id="special">
+      <p class="eyebrow">A FEW LITTLE THINGS</p>
+      <h2>Why You're Special</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Your Smile</h3>
+          <p>May it always find a reason to shine.</p>
+        </article>
+        <article class="card">
+          <h3>Your Heart</h3>
+          <p>Never stop being the wonderful person you are.</p>
+        </article>
+        <article class="card">
+          <h3>Your Dreams</h3>
+          <p>May every dream find its way to you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="quiz">
+      <p class="eyebrow">CONFIDENTIAL TEST</p>
+      <h2>How Well Do You Know Yourself?</h2>
+      <div class="quiz-card">
+        <h3>Stella ko sabse jyada khane mai kya pasand hai?</h3>
+
+        <div id="quizOptions">
+          <button class="option" data-answer="1">1. Dhokla</button>
+          <button class="option" data-answer="2">2. Samosa</button>
+          <button class="option" data-answer="3">3. Pizza</button>
+          <button class="option" data-answer="4">4. Jalebi phapda</button>
+        </div>
+
+        <button id="submitQuiz">SUBMIT ANSWER</button>
+        <p id="quizResult"></p>
+      </div>
+    </section>
+
+    <section class="section" id="gift">
+      <p class="eyebrow">TOP SECRET</p>
+      <h2>A Mystery Gift</h2>
+      <div class="briefcase" id="briefcase">💼</div>
+      <p>Something special is waiting inside.</p>
+      <button id="giftButton">UNLOCK THE GIFT</button>
+      <p id="giftMessage"></p>
+    </section>
+
+    <section class="section finale" id="finale">
+      <p class="eyebrow">THE FINAL CELEBRATION</p>
+      <h2>HAPPY BIRTHDAY</h2>
+      <h1>LENORE ♡</h1>
+      <p>May your world always sparkle.</p>
+      <button id="fireworksButton">LET'S CELEBRATE ✨</button>
+      <div id="fireworks"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>VINCENZO — THE BIRTHDAY AFFAIR</p>
+    <p>Made specially for Lenore. ♡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
